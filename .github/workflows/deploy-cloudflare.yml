@@ -1,0 +1,71 @@
+name: Deploy to Cloudflare
+
+# okurune.com は Cloudflare Workers（okurune-site）の静的アセットとして公開している。
+# main に入ったものをそのまま公開する。リポジトリが公開中の中身と同じであることが前提。
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'tools/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: dd6b374d800f3685621b97f83ce6b227
+    steps:
+      - name: Check deploy credential
+        id: credential
+        shell: bash
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo 'configured=false' >> "$GITHUB_OUTPUT"
+            echo 'CLOUDFLARE_API_TOKEN is not configured; skipping deploy.'
+          else
+            echo 'configured=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout site
+        if: steps.credential.outputs.configured == 'true'
+        uses: actions/checkout@v4
+
+      # アプリが読むカタログを小さいものや空で上書きしないための確認。
+      # 公開中は 18,325 件（2026-09-21）。okaeshi-note の main はまだ 3,609 件なので、
+      # 同期で小さいカタログが入っても公開されないように下限を置いている。
+      - name: Validate catalog payloads
+        if: steps.credential.outputs.configured == 'true'
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for name in ('gifts.json', 'gift-catalog.json', 'articles.json'):
+              p = Path('data') / name
+              if not p.exists():
+                  raise SystemExit(f'missing data/{name}')
+          gifts = json.loads(Path('data/gifts.json').read_text(encoding='utf-8'))
+          app = json.loads(Path('data/gift-catalog.json').read_text(encoding='utf-8'))
+          g, a = len(gifts.get('items') or []), len(app.get('items') or [])
+          if g < 18000 or a < 18000:
+              raise SystemExit(f'catalog unexpectedly small: site={g} app={a}')
+          print(f'ok: site={g} app={a}')
+          PY
+
+      - name: Deploy static assets
+        if: steps.credential.outputs.configured == 'true'
+        shell: bash
+        run: |
+          npx --yes wrangler@4 deploy --name okurune-site --assets . \
+            --compatibility-date 2026-08-31 \
+            --message "GitHub Actions: ${GITHUB_SHA::7} $(git log -1 --format=%s | head -c 80)"

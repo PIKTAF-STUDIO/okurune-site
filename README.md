@@ -1,6 +1,6 @@
 # okurune-site
 
-おくるね公式サイト（https://okurune.com/ ・GitHub Pages）。
+おくるね公式サイト（https://okurune.com/ ・Cloudflare Workers の静的アセット「okurune-site」）。
 piktaf-studio.com/okurune/ から 2026-09-01 に切り出した。
 
 ## 構成
@@ -16,6 +16,13 @@ piktaf-studio.com/okurune/ から 2026-09-01 に切り出した。
 | `data/articles.json` | **アプリが1日1回取得する記事一覧**。パスと項目名を変えない |
 | `css/okurune.css` `js/site.js` | アプリのポップテーマ（app_theme.dart の OkuruneColors）と同じトークンで組んだ共通スタイル・メニュー/カタログの動き |
 | `js/analytics.js` | piktaf-studio.com と共通の GA4 同意管理 |
+
+## 公開のしかた
+
+- main に push すると `.github/workflows/deploy-cloudflare.yml` が wrangler で Cloudflare に公開する（リポジトリの secret `CLOUDFLARE_API_TOKEN` が必要。無いときは何もしない）。
+- 公開前に `data/gifts.json` と `data/gift-catalog.json` が 18,000 件以上あるかを確かめる。小さいカタログで上書きしないため。
+- 2026-12-10 に、公開中の中身（2026-09-23 のデプロイ）をリポジトリに取り込んだ。それまではリポジトリより公開中の方が新しかった。
+- `tiktok.html` は `data/tiktok-posts.json` から `python tools/build_tiktok.py` で作る（TikTok のプロフィールリンクの飛び先）。
 
 ## アプリとの取り決め
 
