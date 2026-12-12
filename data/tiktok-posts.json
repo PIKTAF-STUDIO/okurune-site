@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "posts": [
+  {
+   "key": "frag",
+   "title": "部屋で楽しむ香りのギフト5選",
+   "kicker": "香りものが好きな人へ",
+   "note": "2,000円台からディプティックまで",
+   "account": "@okurune_lab",
+   "posted": "2026-12-14",
+   "tiktok": "",
+   "asOf": "12/17",
+   "items": [
+    {
+     "id": "p_2855",
+     "name": "SUBLI ルームファブリックミスト 60ml",
+     "price": 2200,
+     "desc": "部屋にも布にも使えるミスト",
+     "sub": "深い森と海のような香り",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/stylifemen/cabinet/item/202/fq7202-01_1.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00rvyxb.m7mv1400.g00rvyxb.m7mv22bf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstylifemen%2Ffq7202%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstylifemen%2Fi%2F10696679%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "Rakuten Fashion Men",
+     "checked": "2026-12-13"
+    },
+    {
+     "id": "p_1736",
+     "name": "Foretment ルーズベルト パロサントボトル",
+     "price": 3080,
+     "desc": "香木パロサントを瓶に詰めて",
+     "sub": "インテリアとしても飾れる",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/biople/cabinet/11772741/4570041550599.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00u7q7b.m7mv1d55.g00u7q7b.m7mv268b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiople%2F4570041550599%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiople%2Fi%2F10004293%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "Biople",
+     "checked": "2026-12-13"
+    },
+    {
+     "id": "p_2064",
+     "name": "DULTON オン ザ ロックス ディフューザー",
+     "price": 3950,
+     "desc": "ロックグラス型のディフューザー",
+     "sub": "ウッディーでエキゾチックな香り",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/daily-shop/cabinet/dulton0/4997337087681-tg0.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00rvhdb.m7mv15c5.g00rvhdb.m7mv2506/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaily-shop%2F4997337087681%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdaily-shop%2Fi%2F10004459%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "デイリー通販 楽天市場店",
+     "checked": "2026-12-13"
+    },
+    {
+     "id": "p_1633",
+     "name": "AUX PARADIS ルームフレグランス 100ml",
+     "price": 5680,
+     "desc": "サボン・フルール・シトロンから",
+     "sub": "ひと吹きで部屋が香るスプレー",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/emporio8888/cabinet/09758032/imgrc0203261456.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00uaddb.m7mv1cf1.g00uaddb.m7mv2a0b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femporio8888%2F1882%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Femporio8888%2Fi%2F10004912%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "EMPORIO",
+     "checked": "2026-12-13"
+    },
+    {
+     "id": "p_2244",
+     "name": "diptyque スモールキャンドル ミモザ 70g",
+     "price": 8503,
+     "desc": "ミモザが香る小さめのキャンドル",
+     "sub": "憧れブランドを試しやすいサイズ",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/beautyeru/cabinet/right/07212079/imgrc0072688768.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00quc7b.m7mv19a6.g00quc7b.m7mv26b3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautyeru%2Fdyptique_candle_mimosa_70%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeautyeru%2Fi%2F10035308%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "BeautyL ビューティエル",
+     "checked": "2026-12-13"
+    }
+   ]
+  },
   {
    "key": "dec_bd",
    "title": "12月生まれの友達へ冬の誕生日ギフト5選",

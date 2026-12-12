@@ -33,8 +33,10 @@ def section(p):
             f'<p class="tk-kicker">{esc(p["kicker"])}</p>'
             f'<h2>{esc(p["title"])}</h2>'
             f'<p>{esc(p["note"])}</p>'
-            f'<p class="tk-meta"><span>{md(p["posted"])}に投稿</span><a href="{esc(p["tiktok"])}" target="_blank" rel="noopener">TikTokで見る（{esc(p["account"])}）</a></p>'
-            '</div></div>'
+            + (f'<p class="tk-meta"><span>{md(p["posted"])}に投稿</span><a href="{esc(p["tiktok"])}" target="_blank" rel="noopener">TikTokで見る（{esc(p["account"])}）</a></p>'
+               if p.get("tiktok") else  # TikTok の公開前に先に載せた投稿（Instagram のストーリーのリンク先など）
+               f'<p class="tk-meta"><span>{md(p["posted"])}に{esc(p["account"])}で紹介</span></p>')
+            + '</div></div>'
             f'<div class="gift-grid">{"".join(card(i + 1, it) for i, it in enumerate(p["items"]))}</div>'
             f'<p class="data-note">価格は{md(checked)}に楽天市場で確認したものです。最新の価格・在庫は各ストアの表示をご確認ください。</p>'
             '</section>')
