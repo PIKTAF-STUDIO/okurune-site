@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "posts": [
+  {
+   "key": "dec_bd",
+   "title": "12月生まれの友達へ冬の誕生日ギフト5選",
+   "kicker": "寒い季節にうれしい",
+   "note": "おうち時間があたたかくなるもの",
+   "account": "@okurune_gift",
+   "posted": "2026-12-12",
+   "tiktok": "https://www.tiktok.com/@okurune_gift/photo/7718324279284157697",
+   "asOf": "12/12",
+   "items": [
+    {
+     "id": "p_1871",
+     "name": "HOUSE OF ROSE Oh! Baby ボディ スムーザー N 570g",
+     "price": 2200,
+     "desc": "お風呂でマッサージするだけでつるつる",
+     "sub": "たっぷり570g",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rouge-yao/cabinet/house/obeibi20210920.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00q0kob.m7mv11b6.g00q0kob.m7mv2a64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frouge-yao%2Fhouse1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frouge-yao%2Fi%2F10016447%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "矢尾百貨店 楽天市場店",
+     "checked": "2026-12-12"
+    },
+    {
+     "id": "p_0291",
+     "name": "Relysia バスボム 12個セット",
+     "price": 2980,
+     "desc": "12種類の色と香りが楽しめる",
+     "sub": "冬の長風呂のおともに",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bikenshop/cabinet/biiino/item/main-image/20260203150214_1.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qc0ib.m7mv13fe.g00qc0ib.m7mv2f4d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbikenshop%2Fgs-260203%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbikenshop%2Fi%2F10163811%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "美・健・屋",
+     "checked": "2026-12-12"
+    },
+    {
+     "id": "p_0307",
+     "name": "RoToTo ダブルフェイス クルーソックス",
+     "price": 3080,
+     "desc": "二重構造でふかふか、あたたかい",
+     "sub": "オーガニックコットン×メリノウール",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bas-clothing/cabinet/rototo/r1001-1.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00qepjb.m7mv1146.g00qepjb.m7mv2bfb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbas-clothing%2F21fwgd-501-103-rtdblfc%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbas-clothing%2Fi%2F10034759%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "alo ONLINE SHOP",
+     "checked": "2026-12-12"
+    },
+    {
+     "id": "p_0584",
+     "name": "Francfranc リボン ルームシューズ",
+     "price": 3375,
+     "desc": "リボンがかわいいルームシューズ",
+     "sub": "冬の足元をやさしく",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hanamaruryohin/cabinet/r_2026072907/20260729185818_240_1.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00tvu9b.m7mv100b.g00tvu9b.m7mv2aac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanamaruryohin%2F20260729185818_240%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanamaruryohin%2Fi%2F10094515%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "花丸良品堂 楽天市場店",
+     "checked": "2026-12-12"
+    },
+    {
+     "id": "p_1671",
+     "name": "OPTATUM ピローミスト",
+     "price": 3410,
+     "desc": "枕にひと吹き、眠る前のリラックスに",
+     "sub": "星空のパッケージでギフト向き",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/stylife/cabinet/item/407/mu2407-01_1.jpg?_ex=400x400",
+     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/g00rf71b.m7mv181e.g00rf71b.m7mv2b79/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstylife%2Fmu2407%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstylife%2Fi%2F14745229%2F&rafcid=wsc_i_is_794d8555-b2c8-45dd-a78b-6328a453e1b8",
+     "shop": "Rakuten Fashion",
+     "checked": "2026-12-12"
+    }
+   ]
+  },
   {
    "key": "refa",
    "title": "3,000円前後からReFaギフト5選",
